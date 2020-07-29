@@ -73,7 +73,8 @@ El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día 
 ### 4.Como usuario quiero poder ingresar más de un salario para repartir los gastos entre ellos.
 ### 5.Como usuario deseo recibir avisos para saber cuando estoy gastando de más.
 # Criterios de aceptación
-1. Dado que el usuario quiera ingresar un salario de dos millones de pesos 
+
+1 Dado que el usuario quiera ingresar un salario de dos millones de pesos 
 Y sepa el dinero que se gasta de forma segura con cada ingreso del salario 
 cuando el usuario ingrese estos datos 
 entonces el sistema podrá funcionar y ayudar a controlar el dinero sabiamente 
