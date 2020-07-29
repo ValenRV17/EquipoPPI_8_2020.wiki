@@ -179,3 +179,6 @@ Estar cerca de su límite de gastos.
 **Resultados esperados:**
 El usuario es notificado.
 Se le muestran consejos sobre cómo administrar el dinero que le queda y sobre cómo disminuir estos gastos.
+
+# Validación
+https://docs.google.com/forms/d/195KjVOUt98wyzbs9uVJKJ1jA_cq9Dv5l_zfUCsvw-zY/edit
