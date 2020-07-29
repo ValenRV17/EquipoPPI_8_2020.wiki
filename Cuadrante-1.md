@@ -6,9 +6,6 @@
 
 El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día y que cada vez afecta a más colombianos, según la encuesta hecha por el DANE en el 2018 es un problema que afecta a 5 de cada 10 familias en Colombia. Esto hace que en muchas ocasiones las personas afectadas deban recurrir a pedir prestado dinero o recortar sus gastos, generando así que sus ingresos se reduzcan aún más al intentar saldar sus deudas y que no puedan comprar o pagar cosas realmente necesarias.
 
-# Visión
-
-## Es un proyecto para familias que no saben administrar su dinero con eficiencia y que muchas veces no tienen lo suficiente para pasar el mes, es una app que da información y consejos de como ahorrar y usar el dinero de forma responsable haciendo cálculos de acuerdo a los ingresos que el usuario introduzca, también tomará en cuenta los impuestos y el pago de los servicios básicos, a diferencia de simplemente gastar el dinero nuestro producto hace cálculos de acuerdo a sus ingresos para poder administrar el dinero, nuestro producto permite hacer una planeación y tener más control del dinero.
 
 # **Descripción interesados:**
 
@@ -70,40 +67,40 @@ El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día 
 
 **Objetivos** Darle un uso adecuado al sistema viéndolo como una ayuda o guía para el sustento financiero.
 
+# Visión
+
+## Es un proyecto para familias que no saben administrar su dinero con eficiencia y que muchas veces no tienen lo suficiente para pasar el mes, es una app que da información y consejos de como ahorrar y usar el dinero de forma responsable haciendo cálculos de acuerdo a los ingresos que el usuario introduzca, también tomará en cuenta los impuestos y el pago de los servicios básicos, a diferencia de simplemente gastar el dinero nuestro producto hace cálculos de acuerdo a sus ingresos para poder administrar el dinero, nuestro producto permite hacer una planeación y tener más control del dinero.
+
 # Historias de Usuarios
 ### 1.Como usuario deseo ingresar mi salario para poder controlarlo sabiamente.
-### 2.Como usuario quiero tener mi propia cuenta para poder ingresar desde cualquier otro dispositivo sin perder la información ya puesta.
-### 3.Como usuario deseo llevar un control de mis gastos mensuales para así ver en qué mes ahorre más.
-### 4.Como usuario quiero poder ingresar más de un salario para repartir los gastos entre ellos.
-### 5.Como usuario deseo recibir avisos para saber cuando estoy gastando de más.
-# Criterios de aceptación
-
-1 Dado que el usuario quiera ingresar un salario de dos millones de pesos 
+Dado que el usuario quiera ingresar un salario de dos millones de pesos 
 Y sepa el dinero que se gasta de forma segura con cada ingreso del salario 
 cuando el usuario ingrese estos datos 
 entonces el sistema podrá funcionar y ayudar a controlar el dinero sabiamente 
-
-2 Dado que el usuario tiene su propia cuenta
+### 2.Como usuario quiero tener mi propia cuenta para poder ingresar desde cualquier otro dispositivo sin perder la información ya puesta.
+Dado que el usuario tiene su propia cuenta
 Y tiene información guardada en ella
 cuando el usuario quiera ingresar en otro dispositivo con esa cuenta 
 entonces en sistema le cargará datos de la cuenta del dispositivo anterior 
 Y el sistema debe funcionar con normalidad 
-
-3 Dado que el usuario haya llevado un control de su dinero en la aplicación 
+### 3.Como usuario deseo llevar un control de mis gastos mensuales para así ver en qué mes ahorre más.
+Dado que el usuario haya llevado un control de su dinero en la aplicación 
 y lleve por lo menos dos mesos
 cuando el usuario quiera saber en qué mes ahorró más
 entonces el sistema le mostrará el balance general de ahorro en los meses de funcionamiento 
 
-4 Dado que el usuario quiera ingresar un nuevo salario
+### 4.Como usuario quiero poder ingresar más de un salario para repartir los gastos entre ellos.
+Dado que el usuario quiera ingresar un nuevo salario
 Y haya indicado cargas económicas iguales entre estos salarios 
 cuando el usuario quiera repartir esta carga entre los salarios ingresados
 entonces el sistema calculará y repartirá los gastos entre ellos  
-
-5 Dado que el usuario quiera estar atento de no pasarse con sus gastos habituales 
+### 5.Como usuario deseo recibir avisos para saber cuando estoy gastando de más.
+Dado que el usuario quiera estar atento de no pasarse con sus gastos habituales 
 Y permita recibir avisos de la app
 Y establezca límite de dinero gastado
 cuando el usuario esté gastando de más 
 entonces el sistema enviará un alerta avisando sobre la irregularidad en su manejo de dinero 
+
 # Pruebas de aceptación
 **Nombre:** Ingreso de salario y obtención de consejos
 
