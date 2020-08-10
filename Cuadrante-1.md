@@ -81,32 +81,52 @@ El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día 
 
 # Historias de Usuarios
 ### 1.Como usuario deseo ingresar mi salario para poder controlarlo sabiamente.
-1. **Dado que** el usuario quiera ingresar un salario de dos millones de pesos 
+1. **Dado que** el usuario quiera ingresar un salario de dos millones de pesos
+ 
 **Y** Quiera controlar su dinero con la aplicación
+
 **cuando**el usuario ingrese estos datos 
-**entonces** el sistema podrá funcionar y ayudar a controlar el dinero sabiamente  
+
+**entonces** el sistema podrá funcionar y ayudar a controlar el dinero sabiamente 
+ 
 ### 2.Como usuario quiero tener mi propia cuenta para poder ingresar desde cualquier otro dispositivo sin perder la información ya puesta.
 2. **Dado que** el usuario tiene su propia cuenta
+
 **Y** tiene información guardada en ella
+
 **cuando** el usuario quiera ingresar en otro dispositivo con esa cuenta 
-**entonces en** sistema le cargará datos de la cuenta del dispositivo anterior 
+
+**entonces en** sistema le cargará datos de la cuenta del dispositivo anterior
+ 
 Y el sistema debe funcionar con normalidad 
+
 ### 3.Como usuario deseo llevar un control de mis gastos mensuales para así ver en qué mes ahorre más.
 3. **Dado que** el usuario haya llevado un control de su dinero en la aplicación 
+
 **y** lleve por lo menos dos meses
+
 **cuando** el usuario quiera saber en qué mes ahorró más
+
 **entonces** el sistema le mostrará el balance general de ahorro en los meses de funcionamiento 
 
 ### 4.Como usuario quiero poder ingresar más de un salario para repartir los gastos entre ellos.
 4. **Dado que** el usuario quiera ingresar un nuevo salario
+
 **Y** haya indicado cargas económicas iguales entre estos salarios 
+
 **cuando** el usuario quiera repartir esta carga entre los salarios ingresados
+
 **entonces** el sistema calculará y repartirá los gastos entre ellos  
+
 ### 5.Como usuario deseo recibir avisos para saber cuando estoy gastando de más.
 5. **Dado que** el usuario quiera estar atento de no pasarse con sus gastos habituales 
+
 **Y permita** recibir avisos de la app
+
 **Y establezca** límite de dinero gastado
+
 **cuando** el usuario esté gastando de más 
+
 **entonces** el sistema enviará un alerta avisando sobre la irregularidad en su manejo de dinero 
 
 # Pruebas de aceptación
