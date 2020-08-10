@@ -85,7 +85,7 @@ El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día 
  
 **Y** Quiera controlar su dinero con la aplicación
 
-**cuando**el usuario ingrese estos datos 
+**cuando** el usuario ingrese estos datos 
 
 **entonces** el sistema podrá funcionar y ayudar a controlar el dinero sabiamente 
  
