@@ -221,45 +221,5 @@ Mostrar menú de todos los casos y sugerencias
 
 **-Sistema**
 
-## Tablero de visión
 
-### Visión
-
-Es un proyecto para familias que no saben administrar su dinero con eficiencia y que muchas veces no tienen lo suficiente para pasar el mes, es una app que da información y consejos de como ahorrar y usar el dinero de forma responsable haciendo cálculos de acuerdo a los ingresos que el usuario introduzca, también tomará en cuenta los impuestos y el pago de los servicios básicos, a diferencia de simplemente gastar el dinero nuestro producto hace cálculos de acuerdo a sus ingresos para poder administrar el dinero, nuestro producto permite hacer una planeación y tener más control del dinero.
-
-### Grupo objetivo de interesados
-
-Usuarios: Estudiantes, familias y cualquier persona que necesite organizar sus gastos.
-
-Clientes: politécnico jaime isaza y la institución educativa federico ozanam
-
-### Necesidades de los interesados
-
-La falta de gestión del dinero que tienen las personas.
-
-Conocer un uso correcto de su salario, que le permita mejorar su economía.
-
-### Características
-
-
-Permite que el usuario conozca sus malos hábitos financieros.
-
-permite que el usuario conozca métodos de ahorro, consejos para no malgastar y alternativas económicas de los productos que usa.
-
-Funcionalidades:
-
-Permitir al usuario hacer cálculos sobre sus finanzas
-
-Notifica al usuario que los hábitos financieros son negativos.
-
-muestra sugerencias sobre cómo mejorar su situación económica.
-
-### Beneficios
-
-
-Disminuir malos hábitos financieros
-
-Aumentar la inteligencia económica y sus conocimientos sobre finanzas.
-
-Ayudar a incrementar la capacidad de ahorro del usuario.
 
