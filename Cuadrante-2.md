@@ -223,6 +223,8 @@ Mostrar menú de todos los casos y sugerencias
 
 ## Tablero de visión
 
+Es un proyecto para familias que no saben administrar su dinero con eficiencia y que muchas veces no tienen lo suficiente para pasar el mes, es una app que da información y consejos de como ahorrar y usar el dinero de forma responsable haciendo cálculos de acuerdo a los ingresos que el usuario introduzca, también tomará en cuenta los impuestos y el pago de los servicios básicos, a diferencia de simplemente gastar el dinero nuestro producto hace cálculos de acuerdo a sus ingresos para poder administrar el dinero, nuestro producto permite hacer una planeación y tener más control del dinero.
+
 |Grupo objetivo de interesados|Necesidades de los interesados|Características|Beneficios|
 |---|---|---|---|
 |Usuarios: Estudiantes, familias y cualquier persona que necesite organizar sus gastos.|La falta de gestión del dinero que tienen las personas.|Permite que el usuario conozca sus malos hábitos financieros.|Disminuir malos hábitos financieros.|
