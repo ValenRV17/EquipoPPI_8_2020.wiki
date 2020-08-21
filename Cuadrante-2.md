@@ -221,5 +221,13 @@ Mostrar menú de todos los casos y sugerencias
 
 **-Sistema**
 
+## Tablero de visión
 
+|Grupo objetivo de interesados|Necesidades de los interesados|Características|Beneficios|
+|---|---|---|---|
+|Usuarios: Estudiantes, familias y cualquier persona que necesite organizar sus gastos.|La falta de gestión del dinero que tienen las personas.|Permite que el usuario conozca sus malos hábitos financieros.|Disminuir malos hábitos financieros.|
+|Clientes: politécnico Jaime Isaza y la institución educativa Federico Ozanam.|Conocer un uso correcto de su salario, que le permita mejorar su economía.|Permite que el usuario conozca métodos de ahorro, consejos para no malgastar y alternativas económicas de los productos que usa.|Aumentar la inteligencia económica y sus conocimientos sobre finanzas.|
+|      |      |Funcionalidades: Permitir al usuario hacer cálculos sobre sus finanzas.|Ayudar a incrementar la capacidad de ahorro del usuario.|
+|      |      |Notifica al usuario que hábitos financieros son negativos.|       |
+|      |      |muestra sugerencias sobre cómo mejorar su situación económica.|       | 
 
