@@ -233,3 +233,10 @@ Es un proyecto para familias que no saben administrar su dinero con eficiencia y
 |      |      |Notifica al usuario que hábitos financieros son negativos.|       |
 |      |      |muestra sugerencias sobre cómo mejorar su situación económica.|       | 
 
+## Mapa de historias de usuario
+
+![](https://imgur.com/astDtAF.jpg)
+![](https://imgur.com/tQU0gCj.jpg)
+![](https://imgur.com/8cDwQuI.jpg)
+![](https://imgur.com/2TZKSv6.jpg)
+![](https://imgur.com/jYYQKa2.jpg)
