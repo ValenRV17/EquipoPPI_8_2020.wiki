@@ -9,7 +9,7 @@ El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día 
 
 # Visión
 
-## Es un proyecto para familias que no saben administrar su dinero con eficiencia y que muchas veces no tienen lo suficiente para pasar el mes, es una app que da información y consejos de como ahorrar y usar el dinero de forma responsable haciendo cálculos de acuerdo a los ingresos que el usuario introduzca, también tomará en cuenta los impuestos y el pago de los servicios básicos, a diferencia de simplemente gastar el dinero nuestro producto hace cálculos de acuerdo a sus ingresos para poder administrar el dinero, nuestro producto permite hacer una planeación y tener más control del dinero.
+Es un proyecto para familias que no saben administrar su dinero con eficiencia y que muchas veces no tienen lo suficiente para pasar el mes, es una app que da información y consejos de como ahorrar y usar el dinero de forma responsable haciendo cálculos de acuerdo a los ingresos que el usuario introduzca, también tomará en cuenta los impuestos y el pago de los servicios básicos, a diferencia de simplemente gastar el dinero nuestro producto hace cálculos de acuerdo a sus ingresos para poder administrar el dinero, nuestro producto permite hacer una planeación y tener más control del dinero.
 
 
 
