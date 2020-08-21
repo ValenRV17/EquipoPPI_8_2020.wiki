@@ -221,5 +221,5 @@ Mostrar menú de todos los casos y sugerencias
 
 **-Sistema**
 
-![http://imgfz.com/i/yKiDFfW.jpeg]()
-![http://imgfz.com/i/7hFIe8P.jpeg]()
+![http://imgfz.com/i/yKiDFfW.jpeg]
+![http://imgfz.com/i/7hFIe8P.jpeg]
