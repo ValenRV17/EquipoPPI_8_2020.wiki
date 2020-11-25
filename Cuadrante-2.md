@@ -1,4 +1,4 @@
-[Prototipo de baja fidelidad](https://marvelapp.com/prototype/efg50bh/screen/70786959)
+
 
 # **Descripción interesados:**
 
