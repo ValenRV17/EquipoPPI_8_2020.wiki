@@ -6,7 +6,9 @@
 
 El malgasto o la mala gestión del dinero son problemas muy comunes hoy en día y que cada vez afecta a más colombianos, según la encuesta hecha por el DANE en el 2018 es un problema que afecta a 5 de cada 10 familias en Colombia. Esto hace que en muchas ocasiones las personas afectadas deban recurrir a pedir prestado dinero o recortar sus gastos, generando así que sus ingresos se reduzcan aún más al intentar saldar sus deudas y que no puedan comprar o pagar cosas realmente necesarias.
 
+## Identificación de los interesados
 
+![](https://imgur.com/pscjyML.png)
 
 
 ## Visión
